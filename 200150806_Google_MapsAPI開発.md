@@ -28,9 +28,9 @@ GoogleMapsAPI プログラミングガイド第３版がでるから。
  - 日本語化 二重表記を避けて北方四島や竹島を日本固有の名称で表記
 
 http://goo.gl/bnx6TI
-
-```&amp;language=ja&region=JP```
-
+```
+&language=ja&region=JP
+```
 #### Tips4
 広告を消す、高速道路を消す など、スタイルマップで変更できる。SNAZZY MAP
 poi.business
