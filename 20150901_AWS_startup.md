@@ -15,3 +15,17 @@
  - ab tsung
  - Bees with machinguns
 
+### AWS 星野
+
+### Gengo 富田
+ - 言語のホンヤク
+pagerduty で、誰が連絡可能か
+new relic
+
+### サイタ
+ - SendGrid メールの配送管理
+
+slak hubot
+
+ - chef vs itamae
+
