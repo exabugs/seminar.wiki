@@ -1,3 +1,5 @@
+## IoT縛りの勉強会! IoTLT vol.9 @ Google Inc.
+http://iotlt.connpass.com/event/21491/
 
 ### Google
 - BigQuery
