@@ -40,3 +40,15 @@ $ sudo make install
 -rw-r--r-- 1 root root  29424648  3月 15 21:05 elasticsearch-2.2.1.tar.gz
 -rw-r--r-- 1 root root 160172211  3月 18 14:32 jdk-8u72-linux-x64.rpm
 ```
+
+nginxでkibanaを配信する / nginxをelasticsearchのリバースプロキシとするAdd Star
+http://www.xmisao.com/2014/05/09/nginx-kibana-elasticsearch.html
+
+nginxでBasic認証をする
+http://qiita.com/hayak/items/97c99dfbc82daed0ad45
+
+
+root で起動しちゃう
+```
+$ ./elasticsearch -Des.insecure.allow.root=true
+```
