@@ -62,5 +62,5 @@ $ ./elasticsearch -Des.insecure.allow.root=true
 ```
 
 ## テスト
-elasticsearch : http://210.129.18.69/es/
-kibana        : http://210.129.18.69/
+ - elasticsearch : http://210.129.18.69/es/
+ - kibana        : http://210.129.18.69/
