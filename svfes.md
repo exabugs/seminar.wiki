@@ -20,8 +20,17 @@ http://www.dm-net.co.jp/calendar/2015/023394.php
 -rw-r--r-- 1 root root 160172211  3月 18 14:32 jdk-8u72-linux-x64.rpm
 ```
 
+```
+$ yum install openssl-devel gcc
+```
 
 ```
 $ sudo groupadd -g 500 nginx
 $ sudo useradd -g nginx -u 500 -s /sbin/nologin -d /var/www nginx
+```
+
+```
+$ ./configure --prefix=/opt/nginx --user=nginx --group=nginx --with-http_ssl_module
+$ make
+$ sudo make install
 ```
