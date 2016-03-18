@@ -47,8 +47,20 @@ http://www.xmisao.com/2014/05/09/nginx-kibana-elasticsearch.html
 nginxでBasic認証をする
 http://qiita.com/hayak/items/97c99dfbc82daed0ad45
 
+## 起動
 
+ - nginx
+自動起動がうまくいかないので、ps aux でプロセスを削除
+```
+/etc/init.d/nginx start
+```
+
+ - elasticsearch
 root で起動しちゃう
 ```
 $ ./elasticsearch -Des.insecure.allow.root=true
 ```
+
+## テスト
+http://210.129.18.69/es/
+
