@@ -32,6 +32,8 @@ export AWS_SECRET_ACCESS_KEY='oBn9XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXMv/t'
 export AWS_REGION='ap-northeast-1'
 
 export PATH=$PATH:/usr/local/opt/go/libexec/bin
+export GOPATH=$HOME/go/third-party:$HOME/go/my-project
+export PATH=$HOME/go/third-party/bin:$HOME/go/my-project/bin:$PATH
 ```
 
 新しく ターミナルを立ち上げて、go と入力して動作すればOK。
