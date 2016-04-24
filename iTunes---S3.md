@@ -73,16 +73,18 @@ aws_secret_access_key=OMqdXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXIdtgN
 Mac OS X Yosemiteでyas3fsを使ってS3をマウントする
 http://qiita.com/mmizutani/items/69687c88386e7eb12bb7
 
-1.http://osxfuse.github.com/ からosxfuse.dmgをダウンロードしてきてインストール。
-1.pythonをインストール。
-1.pip install yas3fs
-1.S3のバケットとアクセス権限者を作成。
-1.S3のアクセスIDとキーを.bash_profileに追記。
+1. http://osxfuse.github.com/ からosxfuse.dmgをダウンロードしてきてインストール。
+1. pythonをインストール。
+1. pip install yas3fs
+1. S3のバケットとアクセス権限者を作成。
+1. S3のアクセスIDとキーを.bash_profileに追記。
+
     ```
 export AWS_ACCESS_KEY_ID=YOUR_S3_ACCESS_ID
 export AWS_SECRET_ACCESS_KEY=YOUR_S3_ACCESS_SECRET_KEY
 ```
-1.ターミナルで
+1. ターミナルで
+
     ```
 $ mkdir ~/s3
 $ yas3fs s3://your-s3-bucket-url ~/s3
