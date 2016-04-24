@@ -68,3 +68,20 @@ $ vi ~/.aws/credentials
 aws_access_key_id=AKIAXXXXXXXXXXXXV3OA
 aws_secret_access_key=OMqdXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXIdtgN
 ```
+
+
+
+http://osxfuse.github.com/ からosxfuse.dmgをダウンロードしてきてインストール。
+pythonをインストール。
+pip install yas3fs
+S3のバケットとアクセス権限者を作成。
+S3のアクセスIDとキーを.bash_profileに追記。
+export AWS_ACCESS_KEY_ID=YOUR_S3_ACCESS_ID
+export AWS_SECRET_ACCESS_KEY=YOUR_S3_ACCESS_SECRET_KEY
+ターミナルで
+$ mkdir ~/s3
+$ yas3fs s3://your-s3-bucket-url ~/s3
+これでFinderでもS3バケット内のファイルの読み書き操作ができる。 アンマウントは$ umount ~/s3。
+
+バケット名に「.」が含まれているとNG
+(S3がワイルドカード SSL 証明書を使っているため)
