@@ -4,7 +4,10 @@ http://rochefort.hatenablog.com/entry/2016/02/02/080000
 
 https://github.com/s3fs-fuse/s3fs-fuse
 
-go のインストール
+### OSXFUSE のインストール
+http://osxfuse.github.io/
+
+### go のインストール
 ```
 $ brew install go
 ```
@@ -27,10 +30,6 @@ $ vi ~/.bashrc
 ```
 
 ```
-export AWS_ACCESS_KEY_ID='AKIAXXXXXXXXXXXXWGOA'
-export AWS_SECRET_ACCESS_KEY='oBn9XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXMv/t'
-export AWS_REGION='ap-northeast-1'
-
 export PATH=$PATH:/usr/local/opt/go/libexec/bin
 export GOPATH=$HOME/go/third-party:$HOME/go/my-project
 export PATH=$HOME/go/third-party/bin:$HOME/go/my-project/bin:$PATH
@@ -45,4 +44,27 @@ goofys のインストール
 ```
 $ go get github.com/kahing/goofys
 $ go install github.com/kahing/goofys
+```
+
+
+-f をつけるとログ掃きながらforegroundで実行してくれます。
+
+```
+#!/bin/bash
+
+#goofys -f --profile itunes --region ap-northeast-1 exabugs.itunes itunes
+goofys --profile itunes --region ap-northeast-1 exabugs.itunes itunes
+```
+
+
+### AWS 設定
+
+```
+$ vi ~/.aws/credentials 
+```
+
+```
+[itunes]
+aws_access_key_id=AKIAXXXXXXXXXXXXV3OA
+aws_secret_access_key=OMqdXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXIdtgN
 ```
