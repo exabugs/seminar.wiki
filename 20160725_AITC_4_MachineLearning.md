@@ -1,11 +1,10 @@
-AITCオープンラボ 第四回 機械学習勉強会
+##AITCオープンラボ 第四回 機械学習勉強会
 
 ハッシュタグ #aitcjp
 FB
 
 
-Amazon
-富永(TIS R&D AI技術推進 インフラ運用自動化)
+### Amazon 富永(TIS R&D AI技術推進 インフラ運用自動化)
 位置づけ
 
  - 学習済み機械学習 FaceAPI SpeachAPI 日本語-英語
@@ -87,8 +86,7 @@ Prediction
 
 
 -------------------------------------------------------------------------------
-Google
-佐藤一憲(Google Japan  GCP  データ&分析)
+### Google 佐藤一憲(Google Japan  GCP  データ&分析)
 ニューラルネットワークと
 
 ニューラルネットワーク　＝　学習できる関数
@@ -157,8 +155,8 @@ TensorFlow による設計。この秋から。
 TPU。Googleが開発しているCPU。8ビット。
 
 ----------------------------------------------------
+### MS田丸健三郎(Microsoft)
 AI 機械学習によりにより何が変わろうしているのか
-田丸健三郎(Microsoft)
 
 azure.microsoft.com/en-us/documentation/videos/home/
 www.microsoft.com/ja-jp/mic/seminar/seminarlist.aspx
