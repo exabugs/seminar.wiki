@@ -68,7 +68,7 @@ Rails, React をスルーしてもいいけど、変わった後の世界は知�
 ## REST/Web
  - 多様なURL
  - 少ない振る舞い (HTTP Method) GET/POST/PUT/DELETE
-　  統一されたインタフェース
+ - 統一されたインタフェース
  - 状態を持たない
  - ハイパーリンク
 
