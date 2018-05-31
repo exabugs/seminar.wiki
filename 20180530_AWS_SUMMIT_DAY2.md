@@ -1,5 +1,11 @@
 ## DAY 2
 
+### まとめ
+ - クラウドネイティブというコンテキストにおいて、アーキテクチャは議論されるが、セキュリティと運用についてはどうか。
+ - Master-Target 構成が多い。ログは Master に集約。必要なハンドリングは Master 側の Lambda で処理.
+ - Well-Architected
+
+
 ### Spot Instance Deep Dive
  - Spot BLock １から６時間 停止されない
  - Spot Fleet
@@ -120,4 +126,112 @@ AWS Answers AWS LimitMonitor
 まとめ
  - あるべきししんとして W-A
  - Trusted Advisor
+
+## DevSecOps モニタリング
+Agility 構築、運用、
+
+正確に安全に実現するか
+同じビジネスKPI
+
+ - クラウドネイティブセキュリティ
+ - AWS上での実装方法
+
+運用やセキュリティについて、クラウドネイティブとはという議論
+
+Metrics-Based
+Event-Based
+Rule-Based (中長期のモニタリング)
+
+TrustedAdvisor
+CloudTrail
+GuardDuty
+CloudWatch
+Config
+Macie
+
+Master - Target
+
+IAM User は、マスター側には作るけども、Target 側にはロールだけを作る
+
+#### 展開方法
+CloudFormation マルチアカウント、マルチリージョン対応。SAM対応。
+CloudFormation package
+スタックセット
+
+CloudWatch Event Bus (target - master に投げる)
+
+CloudTrail realtime insight
+
+AWS Config
+構成管理。
+
+インベントリ。EC2 の構成内容のデータ
+
+SSM Agent、CLI は AmazonLinux に含まれる
+Cloudwatch Agent は手動
+
+## セキュリティオートメーションの実践
+ - クラウド時代に必要なオートメーション
+ - パターン
+ - セキュリティのユースケース
+
+### 必要なオートメーション
+かつて
+ - スプレッドシート、ポリシー文書、チェックリスト
+ - 大きな労力が必要
+
+自動化しなければならないさらに重要な理由
+ - 拡張性 → セキュリティの自動追従
+ - コスト → 労力・時間の削減　将来のリソースが、今はわからないはず。継続的な監視と評価。
+ - 信頼性　品質の担保、人為的ミス排除。データと人の分離。人はツールの開発に。実行は機械に。
+
+### 自動化の最小パターン
+入力ー評価ー実行
+
+メトリクスベース、閾値。異常検知。
+イベントベース、任意。定期。
+ルールベース
+
+取得、解析、比較、演算
+
+通知、確認、修正、対応、分析、
+
+## Lambda
+キャパシティプランニングができないので。
+
+### リスクベースのアプローチ。
+脅威、標的型攻撃マルウェア、サイバー攻撃
+脆弱性、セキュリティホール、
+情報資産、機密情報、個人情報
+
+脅威にまつわるオートメーション
+TOOL' WAF, FirewallManager
+
+DDOS攻撃
+ALB, CloudFront -> Bucket -> Lambda -> WAF -> IPアドレスのブロック
+
+IPブラックリスト
+CloudWatchEvents -> BlackListを購入取得 -> WAF -> ブロックルール
+
+ハニーポットに誘導されたアクセス解析
+
+### GuardDuty
+マスターアカウント メンバーアカウント
+マルウェア駆除 runCommand
+なりすまし
+
+StepFunctions + Lambda
+
+脆弱性にまつわるオートメーション
+AWS Config + Config Rules
+SystemManager Inventory + AWS Config
+
+Inspector
+
+### まとめ
+適応型セキュリティアーキテクチャ
+防御、検知、対応、予測。
+肝は、継続的監視と分析。これが回るようになれば、適応型が実現できる。
+ログは収集されて分析されている
+
 
