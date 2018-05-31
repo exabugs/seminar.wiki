@@ -4,7 +4,7 @@
  - クラウドネイティブというコンテキストにおいて、アーキテクチャは議論されるが、セキュリティと運用についてはどうか。
  - Master-Target 構成が多い。ログは Master に集約。必要なハンドリングは Master 側の Lambda で処理.
  - Well-Architected
-
+ - ML の本番適用も、DevOps (Infrastructure as Code, Microservices, Continuous Delivery, Rollback)
 
 ### Spot Instance Deep Dive
  - Spot BLock １から６時間 停止されない
@@ -234,4 +234,25 @@ Inspector
 肝は、継続的監視と分析。これが回るようになれば、適応型が実現できる。
 ログは収集されて分析されている
 
+## IAM
+AWSアカウント：ルート。制限不可。サポート契約変更、侵入テスト申請などは、これだけ。
+IAMユーザ：手動操作用。個人ごと。システムやアプリへの組み込みは避ける。
+IAMロール：EC2,Lambdaに割り当て。SDKやCLIで利用。外部ユーザがフェデレーション。IAMユーザが切り替えて利用。
 
+## ML OPS 
+まずはビジネス課題から。良質のデータがすでに準備されている必要がある。一度使って終わりではない。
+QuickSight 東京リージョン
+
+いかに早くループを回せるか。
+予測結果が正しいかの検証
+
+ML も DevOps 
+ - Infrastructure as Code
+ - Microservices
+ - Continuous Delivery
+
+違い
+・複数のモデルを平行することが多い
+・バージョン管理では、コードだけでなく、学習データも合わせて。
+・データ整備、モデル構築、アプリ開発・運用、ビジネスと複数チームが協働する
+・本番環境でABテストを実施するのが一般的なやり方。
