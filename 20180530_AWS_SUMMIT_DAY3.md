@@ -234,3 +234,51 @@ Resolver
 
 ## ApolloProvider
 aws-sample photo sample
+
+## Perfomance Management
+ - CPU, Memory, IOPS, Latency
+ - アプリケーションレイヤのレイテンシやスループット
+ - 業務の効率度合い、課金額、ビジネス的な命題、コンバージョンレート、データ分析、
+
+## パフォーマンスを向上、低下させる要因
+ - 社会的な要因
+ - 負荷の増加
+ - 依存するサービスのトラブルや変更
+ - システムの変更、エントロピーの増大
+ - インフラストラクチャのトラブル
+ - スケールアウト、イン、などの変更
+
+Everything fails all the time.
+
+All errors will plus/minus three statements of the place where you last changed the program.
+
+アプリケーションのメトリクスを監視
+アプリケーションの重要処理をロギング
+シンセティックトラフィックによる外形監視
+分散トレーシング
+デプロイメント・パイプライン
+
+アプリケーションのメトリクス監視
+Cloudwatch Custom Metrics
+UDP daemon (localhost UDP) にデータを投げるだけ。
+
+アプリケーションの重要処理をロギング
+Cloudwatch logs agent
+
+シンセティックトラフィックによる外形監視
+CloudWatch Events Lambda Function を起動して、状態を監視して、記録する。
+
+分散トレーシング
+連携し合うマイクロサービス間のサービスを把握する
+X-Ray 分散トレーシングサービス
+
+Trace - Ssgment - subsegment
+
+x-ray daemon にアプリから投げる
+
+デプロイメントパイプライン
+アプリケーションレイヤで起きた問題はアプリケーションのレイヤで。
+CI/CDパイプライン
+
+CodeDeploy エージェントを入れる
+
