@@ -1,3 +1,7 @@
+## まとめ
+ - Fargate 高いかも。普段はスポットインスタンスで。
+ - バッチ実行など確実に起動して終了までターミネートされたくないジョブだけ、Fargate にする。
+ - じゃあ、AWS Batch とどう違う？
 
 ## Keynote
 
@@ -133,4 +137,100 @@ TargetTracking を利用したオートスケーリング
 １ホスト１コンテナ
 DistinctInstance
 
+## Media Service 動画コンテンツの価値向上
+動画価値を自動的に高める
 
+シーンや出演者などでコンテンツを探す
+再利用を容易に。
+→機械学習を使って、内包する情報を抽出する
+
+Rekognition
+Lambda
+Elemental MediaCOnvert
+
+### Rekognition
+動画認識機能、有名人検索
+人物追跡
+リアルタイムストリーミング
+
+コンテンツ内に、誰がいつ写っているか。
+メタ情報を元に、ハイライトシーンのクリッピング
+８GB以下
+
+ファイルとライブストリーム
+AWS MediaConvert
+AWS MediaLive
+
+MediaConvert
+フルマネージド トランスコードサービス
+利用量課金
+MediaLive
+ライブエンコード
+
+コンテンツ索引とメタデータ生成
+
+## NoSQL on AWS の勘所
+キーバリューストア
+カラム志向
+ドキュメント志向
+グラフ志向
+
+どこまでもスケールしたい
+程レイテンシ、高スループット
+
+DynamoDB
+ElastiCache
+Neptune
+
+SPARQL Gremlin
+TinkerPop W3C RDF
+
+連結データ
+ソーシャルネットワーク
+レストランのレコメンデーション
+不正取引の検出
+
+キャッシング、セッション情報、データベースアクセスのキャッシュ、
+IoTソリューション、センサデータ、
+
+ホットとコールドでテーブルを分けるパターン
+
+　行人坂.tech
+
+
+## AppSync
+### GraphQL
+ - API用のクエリ言語であり、ランタイムである。
+ - クライアントがサーバから取得、変更、購読できるようにするためのデータ言語です
+   query mutation subscription
+
+### REST API
+ - ドキュメント管理が面倒
+ - 利用方法を理解するのがたいへん
+ - オーバーフェッチ: 余計なデータ
+ - アンダーフェッチ: 複数のAPIコールが必要
+ - せっかくリアクティブなのに、、、
+
+ - インタフェースがクリーンになる
+ - 通信オーバーヘッドが削減
+ - API ドキュメント自動生成
+
+ - 型指定されたスキーマ
+ - クライアントからのレスポンス形式の指定
+ - サブスクリプションを利用したリアルタイム処理
+
+AppSync のサブスクリプションでは、MQTT over WebSocket
+
+フルマネージド
+スケールする
+
+AWS App Sync Client (SDK)
+Data Source
+Identity: Key or IAM or Cognito
+GraphQL Proxy リアルタイム、オフライン、コンフリクト ,アクセスコントロール
+Operation
+Action
+Resolver
+
+## ApolloProvider
+aws-sample photo sample
