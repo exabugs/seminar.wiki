@@ -48,3 +48,19 @@ X-Ray を npm install する
  オートスケール。時間起動はオートヒーリングの個数を指定
 ## 廃棄容易性
 　スポットインスタンス
+## 開発・本番一致
+ドッカーイメージ、CloudFormationテンプレートなど、同一性が担保できるコンポーネントを分界点として渡す
+
+LocalStack
+DynmoDBLocal
+
+
+# テスト駆動
+## 
+
+aws-lambda-mock-context
+
+レガシーサバンナ、情報の少ない戦場。
+
+
+
